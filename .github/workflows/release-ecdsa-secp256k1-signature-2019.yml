@@ -30,6 +30,12 @@ jobs:
         working-directory: packages/ecdsa-secp256k1-signature-2019
         run: npm ci
       - name: Semantic Release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         uses: cycjimmy/semantic-release-action@v6
         with:
+          extra_plugins: |
+            @semantic-release/changelog
+            @semantic-release/git
+            semantic-release-monorepo
           working_directory: packages/ecdsa-secp256k1-signature-2019

@@ -1,5 +1,6 @@
 {
   "tagFormat": "ecdsa-secp256k1-signature-2019-v${version}",
+  "extends": "semantic-release-monorepo",
   "branches": ["main"],
   "plugins": [
     "@semantic-release/commit-analyzer",
