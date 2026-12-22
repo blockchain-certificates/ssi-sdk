@@ -4,7 +4,7 @@
   "version": "1.0.3",
   "author": "Bloom Team <team@bloom.co>",
   "license": "Apache-2.0",
-  "repository": "https://github.com/hellobloom/ssi-sdk/tree/main/packages/ecdsa-secp256k1-signature-2019",
+  "repository": "https://github.com/blockchain-certificates/ssi-sdk/tree/main/packages/ecdsa-secp256k1-signature-2019",
   "exports": {
     "import": "./dist/ecdsa-secp256k1-signature-2019.esm.js",
     "require": "./dist/index.js"
